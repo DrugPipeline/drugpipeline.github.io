@@ -1,5 +1,21 @@
 [
   {
+    "title": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+    "link": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-13T22:03:48.000Z",
+    "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding."
+  },
+  {
+    "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+    "link": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-13T12:00:00.000Z",
+    "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week."
+  },
+  {
     "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
     "link": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
     "source": "STAT News",
@@ -176,28 +192,36 @@
     "summary": "GTA 6 is a cultural phenomenon. It’s also littered with satire of the U.S. health care system."
   },
   {
+    "title": "Top product forecasts for 2027",
+    "link": "https://www.nature.com/articles/d41573-026-00193-4",
+    "source": "Nature Reviews Drug Discovery",
+    "category": "research",
+    "date": "2026-12-11T00:00:00.000Z",
+    "summary": ""
+  },
+  {
+    "title": "25 years of pharmaceutical revenues: growth trends and leading products",
+    "link": "https://www.nature.com/articles/d41573-026-00196-1",
+    "source": "Nature Reviews Drug Discovery",
+    "category": "research",
+    "date": "2026-12-11T00:00:00.000Z",
+    "summary": ""
+  },
+  {
+    "title": "Upcoming FDA approval decisions in Q1 2027",
+    "link": "https://www.nature.com/articles/d41573-026-00194-3",
+    "source": "Nature Reviews Drug Discovery",
+    "category": "research",
+    "date": "2026-12-11T00:00:00.000Z",
+    "summary": ""
+  },
+  {
     "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
     "link": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss",
     "source": "STAT News",
     "category": "industry",
     "date": "2026-12-10T22:51:21.000Z",
     "summary": "State regulators are pushing major insurers and a hospital system to limit costs."
-  },
-  {
-    "title": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
-    "link": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-10T19:00:00.000Z",
-    "summary": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines."
-  },
-  {
-    "title": "STAT+: Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it",
-    "link": "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-10T18:06:54.000Z",
-    "summary": "A look at what happened when Buffett teamed up with Jamie Dimon and Jeff Bezos to try and tame runaway health care costs."
   },
   {
     "title": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
@@ -222,6 +246,14 @@
     "category": "industry",
     "date": "2026-12-10T13:52:00.000Z",
     "summary": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech’s shares collapsed and GSK formed a major…"
+  },
+  {
+    "title": "Navigating the NAMs roadmap: balancing innovation and patient safety in biotherapeutic development",
+    "link": "https://www.nature.com/articles/s41573-026-01573-6",
+    "source": "Nature Reviews Drug Discovery",
+    "category": "research",
+    "date": "2026-12-10T00:00:00.000Z",
+    "summary": ""
   },
   {
     "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
