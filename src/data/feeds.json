@@ -1,5 +1,101 @@
 [
   {
+    "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
+    "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+    "source": "BioPharma Dive",
+    "category": "industry",
+    "date": "2026-12-16T16:27:35.000Z",
+    "summary": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic."
+  },
+  {
+    "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
+    "link": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
+    "source": "BioPharma Dive",
+    "category": "industry",
+    "date": "2026-12-16T15:13:00.000Z",
+    "summary": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval left the door open for competitors."
+  },
+  {
+    "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
+    "link": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-16T14:40:48.000Z",
+    "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data."
+  },
+  {
+    "title": "STAT+: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more",
+    "link": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-16T14:35:56.000Z",
+    "summary": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA"
+  },
+  {
+    "title": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
+    "link": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-16T14:00:00.000Z",
+    "summary": "Three Democratic lawmakers reintroduced two bills that would bolster U.S. domestic pharmaceuticals manufacturing and, they say, lower drug prices."
+  },
+  {
+    "title": "Senate hearing puts pressure on whole-leaf kratom",
+    "link": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-16T12:52:53.000Z",
+    "summary": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI."
+  },
+  {
+    "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+    "link": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-16T12:00:00.000Z",
+    "summary": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients"
+  },
+  {
+    "title": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
+    "link": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-16T09:30:00.000Z",
+    "summary": "“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health."
+  },
+  {
+    "title": "Opinion: What my OCD taught me about doctoring in the age of AI",
+    "link": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-16T09:30:00.000Z",
+    "summary": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”"
+  },
+  {
+    "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
+    "link": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-16T09:30:00.000Z",
+    "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data."
+  },
+  {
+    "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
+    "link": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-16T09:30:00.000Z",
+    "summary": "In recent weeks, Epic’s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin."
+  },
+  {
+    "title": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
+    "link": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-16T09:30:00.000Z",
+    "summary": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO."
+  },
+  {
     "title": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
     "link": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
     "source": "STAT News",
@@ -112,54 +208,6 @@
     "summary": "\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\""
   },
   {
-    "title": "Opinion: Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
-    "link": "https://www.statnews.com/2026/12/15/medicare-obesity-drugs-coverage-glp-1-bridge-program/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-15T09:30:00.000Z",
-    "summary": "The Trump administration needs to fix Medicare’s approach to obesity drugs, a policy expert writes."
-  },
-  {
-    "title": "STAT+: The nation’s biggest anti-weed advocate is playing the long game",
-    "link": "https://www.statnews.com/2026/12/15/kevin-sabet-profile-founder-smart-approaches-to-marijuana/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-15T09:30:00.000Z",
-    "summary": "The nation’s most prominent critic of legalized marijuana is playing the long game: \"Not going to have a drug-free America tomorrow.\""
-  },
-  {
-    "title": "STAT+: Dupixent is a blockbuster drug. For a relative few, is it also risky?",
-    "link": "https://www.statnews.com/pharmalot/2026/12/15/dupixent-side-effects-lymphoma-lawsuits-ctcl-sanofi-regeneron/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-15T09:30:00.000Z",
-    "summary": "Dupixent is a blockbuster drug. For a relative few, is it also risky?"
-  },
-  {
-    "title": "STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
-    "link": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-15T08:59:50.000Z",
-    "summary": "A judge has tossed out a federal lawsuit against UnitedHealth Group over Medicare Advantage payments, a major victory for the insurer."
-  },
-  {
-    "title": "STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
-    "link": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-15T08:39:46.000Z",
-    "summary": "AstraZeneca is buying Rhythm Pharmaceuticals, the maker of a drug for rare forms of obesity, for $10.1 billion, expanding its rare disease portfolio."
-  },
-  {
-    "title": "STAT+: Sleuths sicced AI on a million papers. Now, a Nobel laureate’s work is in question",
-    "link": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-15T03:52:00.000Z",
-    "summary": "Hundreds of peer-reviewed papers allegedly contained data created through random number generators but presented as the results of real experiments"
-  },
-  {
     "title": "Author Correction: In vivo chimeric antigen receptor (CAR)-T cell therapy",
     "link": "https://www.nature.com/articles/s41573-026-01610-4",
     "source": "Nature Reviews Drug Discovery",
@@ -176,44 +224,12 @@
     "summary": ""
   },
   {
-    "title": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
-    "link": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-14T22:32:01.000Z",
-    "summary": "Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned."
-  },
-  {
-    "title": "STAT+: ASH highlights: Data on a drug for a rare blood vessel disorder and a look at ‘financial toxicity’",
-    "link": "https://www.statnews.com/2026/12/14/ash-highlights-relay-therapeutics-financial-toxicity/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-14T21:20:00.000Z",
-    "summary": "Highlights from a hematology meeting include fresh data on a drug for a rare blood vessel disorder and Merck’s acquired treatment for chronic myeloid leukemia."
-  },
-  {
-    "title": "STAT+: Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder",
-    "link": "https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-14T21:00:00.000Z",
-    "summary": "Vascular anomalies, a rare blood vessel disorder, could get a second treatment if promising data from Relay holds up in an expanded trial."
-  },
-  {
     "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
     "link": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
     "source": "BioPharma Dive",
     "category": "industry",
     "date": "2026-12-14T20:05:00.000Z",
     "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion."
-  },
-  {
-    "title": "STAT+: Who’s making nine figures in health care, and the hospital scene in GTA 6",
-    "link": "https://www.statnews.com/2026/12/14/health-care-ceo-compensation-humana-medicare-advantage-strategy-health-care-inc/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-14T19:37:06.000Z",
-    "summary": "We reveal the highest-paid CEOs in health care, in this week's Health Care Inc. newsletter."
   },
   {
     "title": "Cabaletta halts testing of autoimmune cell therapy after patient death",
@@ -286,22 +302,6 @@
     "category": "regulatory",
     "date": "2026-12-11T22:29:40.000Z",
     "summary": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease."
-  },
-  {
-    "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-    "link": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
-    "source": "BioPharma Dive",
-    "category": "industry",
-    "date": "2026-12-11T17:12:00.000Z",
-    "summary": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug."
-  },
-  {
-    "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
-    "link": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
-    "source": "BioPharma Dive",
-    "category": "industry",
-    "date": "2026-12-11T16:32:00.000Z",
-    "summary": "The deal will stock the startup with $202 million to advance a one-time genetic medicine for a common form of muscular dystrophy."
   },
   {
     "title": "Top product forecasts for 2027",
