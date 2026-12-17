@@ -1,5 +1,69 @@
 [
   {
+    "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+    "link": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+    "source": "BioPharma Dive",
+    "category": "industry",
+    "date": "2026-12-17T17:13:00.000Z",
+    "summary": "News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices."
+  },
+  {
+    "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
+    "link": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-17T16:54:29.000Z",
+    "summary": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously treated federal workers."
+  },
+  {
+    "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
+    "link": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
+    "source": "BioPharma Dive",
+    "category": "industry",
+    "date": "2026-12-17T16:04:00.000Z",
+    "summary": "Armed with one of the year’s larger venture funding rounds, the company joins a slew of biotechs in a race to find a better treatment for COPD."
+  },
+  {
+    "title": "STAT+: CDC backs vaccines in measles fight",
+    "link": "https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-17T15:16:50.000Z",
+    "summary": "Time is running out for the Senate to pass a major health package, and vaccines are a major component of the CDC plan to fight measles."
+  },
+  {
+    "title": "STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules",
+    "link": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-17T14:40:01.000Z",
+    "summary": "GSK announced yesterday afternoon it was buying Clement Therapeutics. The buyout is worth up to $1.4 billion, and will give GSK global rights to a respiratory drug called CMT-133."
+  },
+  {
+    "title": "STAT+: Pharmalittle: We’re reading about mRNA cancer vaccine results, betting on clinical trials, and more",
+    "link": "https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-17T14:35:13.000Z",
+    "summary": "Merck and Moderna said their mRNA cancer vaccine has shown preliminary efficacy against a form of bladder cancer"
+  },
+  {
+    "title": "STAT+: Epic’s lobbying over AI laws in its home state",
+    "link": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-17T13:59:57.000Z",
+    "summary": "In this edition of STAT Health Tech: Epic's lobbying in its home state, a closer look at an AI heart analysis tool, and a dispatch from NeurIPS."
+  },
+  {
+    "title": "When is Tamiflu actually effective? New research puts antiviral to test",
+    "link": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-17T13:22:36.000Z",
+    "summary": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds."
+  },
+  {
     "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
     "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
     "source": "STAT News",
@@ -152,54 +216,6 @@
     "summary": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA"
   },
   {
-    "title": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
-    "link": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-16T14:00:00.000Z",
-    "summary": "Three Democratic lawmakers reintroduced two bills that would bolster U.S. domestic pharmaceuticals manufacturing and, they say, lower drug prices."
-  },
-  {
-    "title": "Senate hearing puts pressure on whole-leaf kratom",
-    "link": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-16T12:52:53.000Z",
-    "summary": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI."
-  },
-  {
-    "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
-    "link": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-16T12:00:00.000Z",
-    "summary": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients"
-  },
-  {
-    "title": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
-    "link": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-16T09:30:00.000Z",
-    "summary": "“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health."
-  },
-  {
-    "title": "Opinion: What my OCD taught me about doctoring in the age of AI",
-    "link": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-16T09:30:00.000Z",
-    "summary": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”"
-  },
-  {
-    "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
-    "link": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-16T09:30:00.000Z",
-    "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data."
-  },
-  {
     "title": "AI platform designs dual-target peptides",
     "link": "https://www.nature.com/articles/d41573-026-00202-6",
     "source": "Nature Reviews Drug Discovery",
@@ -262,22 +278,6 @@
     "category": "industry",
     "date": "2026-12-14T20:05:00.000Z",
     "summary": "New study results surpassed Wall Street expectations as well as benchmarks associated with AbbVie’s blockbuster biologic Skyrizi, lifting Oruka’s market value past $7 billion."
-  },
-  {
-    "title": "Cabaletta halts testing of autoimmune cell therapy after patient death",
-    "link": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
-    "source": "BioPharma Dive",
-    "category": "industry",
-    "date": "2026-12-14T17:13:00.000Z",
-    "summary": "The news represents the latest big setback for a field that’s now seen several programs slowed by serious safety concerns."
-  },
-  {
-    "title": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study",
-    "link": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
-    "source": "BioPharma Dive",
-    "category": "industry",
-    "date": "2026-12-14T16:34:00.000Z",
-    "summary": "Milvexian’s second negative readout in a large trial sparked a share sell-off and surprised some analysts, as a rival Bayer drug recently approved by U.S. regulators succeeded in a similar setting."
   },
   {
     "title": "Expanding the therapeutic landscape",
