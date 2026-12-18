@@ -1,5 +1,21 @@
 [
   {
+    "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+    "link": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-17T22:22:42.000Z",
+    "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone."
+  },
+  {
+    "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
+    "link": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-17T21:53:42.000Z",
+    "summary": "The Trump administration is tightening eligibility for a federal drug discount program after finding some clinics serving people with STD and tuberculosis “misused” it."
+  },
+  {
     "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
     "link": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
     "source": "BioPharma Dive",
@@ -200,22 +216,6 @@
     "summary": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors."
   },
   {
-    "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
-    "link": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-16T14:40:48.000Z",
-    "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data."
-  },
-  {
-    "title": "STAT+: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more",
-    "link": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-16T14:35:56.000Z",
-    "summary": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA"
-  },
-  {
     "title": "AI platform designs dual-target peptides",
     "link": "https://www.nature.com/articles/d41573-026-00202-6",
     "source": "Nature Reviews Drug Discovery",
@@ -310,21 +310,5 @@
     "category": "regulatory",
     "date": "2026-12-11T22:29:40.000Z",
     "summary": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease."
-  },
-  {
-    "title": "Top product forecasts for 2027",
-    "link": "https://www.nature.com/articles/d41573-026-00193-4",
-    "source": "Nature Reviews Drug Discovery",
-    "category": "research",
-    "date": "2026-12-11T00:00:00.000Z",
-    "summary": ""
-  },
-  {
-    "title": "25 years of pharmaceutical revenues: growth trends and leading products",
-    "link": "https://www.nature.com/articles/d41573-026-00196-1",
-    "source": "Nature Reviews Drug Discovery",
-    "category": "research",
-    "date": "2026-12-11T00:00:00.000Z",
-    "summary": ""
   }
 ]
