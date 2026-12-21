@@ -5,7 +5,7 @@
     "source": "STAT News",
     "category": "industry",
     "date": "2026-12-20T19:56:40.000Z",
-    "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning"
+    "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning."
   },
   {
     "title": "Opinion: What do students gain from the first two years of medical school?",
@@ -264,6 +264,14 @@
     "summary": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic."
   },
   {
+    "title": "AI platform designs dual-target peptides",
+    "link": "https://www.nature.com/articles/d41573-026-00202-6",
+    "source": "Nature Reviews Drug Discovery",
+    "category": "research",
+    "date": "2026-12-16T00:00:00.000Z",
+    "summary": ""
+  },
+  {
     "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
     "link": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
     "source": "FDA Press Releases",
@@ -278,5 +286,21 @@
     "category": "regulatory",
     "date": "2026-12-15T14:52:27.000Z",
     "summary": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
+  },
+  {
+    "title": "Author Correction: In vivo chimeric antigen receptor (CAR)-T cell therapy",
+    "link": "https://www.nature.com/articles/s41573-026-01610-4",
+    "source": "Nature Reviews Drug Discovery",
+    "category": "research",
+    "date": "2026-12-15T00:00:00.000Z",
+    "summary": ""
+  },
+  {
+    "title": "Author Correction: Approvals by the China NMPA in 2025",
+    "link": "https://www.nature.com/articles/s41573-026-01611-3",
+    "source": "Nature Reviews Drug Discovery",
+    "category": "research",
+    "date": "2026-12-15T00:00:00.000Z",
+    "summary": ""
   }
 ]
