@@ -1,5 +1,93 @@
 [
   {
+    "title": "AstraZeneca axes bispecific cancer drug in research setback",
+    "link": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+    "source": "BioPharma Dive",
+    "category": "industry",
+    "date": "2026-12-22T21:16:00.000Z",
+    "summary": "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts…"
+  },
+  {
+    "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
+    "link": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-22T17:36:36.000Z",
+    "summary": "U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere."
+  },
+  {
+    "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+    "link": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+    "source": "BioPharma Dive",
+    "category": "industry",
+    "date": "2026-12-22T17:20:00.000Z",
+    "summary": "After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers."
+  },
+  {
+    "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
+    "link": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+    "source": "BioPharma Dive",
+    "category": "industry",
+    "date": "2026-12-22T17:06:00.000Z",
+    "summary": "Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class."
+  },
+  {
+    "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+    "link": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-22T17:01:52.000Z",
+    "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status."
+  },
+  {
+    "title": "STAT+: Money, access, power: The MEHA summit",
+    "link": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-22T16:14:29.000Z",
+    "summary": "Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter."
+  },
+  {
+    "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+    "link": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-22T15:52:19.000Z",
+    "summary": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S."
+  },
+  {
+    "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
+    "link": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-22T15:46:59.000Z",
+    "summary": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China."
+  },
+  {
+    "title": "Deaths caused by infectious diseases are falling, study reports",
+    "link": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-22T15:41:42.000Z",
+    "summary": "Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023."
+  },
+  {
+    "title": "STAT+: HHS watchdog probes Epic over information blocking",
+    "link": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-22T14:32:11.000Z",
+    "summary": "In this edition of STAT Health Tech: HHS watchdog looking into Epic's alleged information blocking, paying for AI tools in medicine, and more."
+  },
+  {
+    "title": "STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
+    "link": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-22T14:06:02.000Z",
+    "summary": "The FDA greenlighted Gilead’s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer"
+  },
+  {
     "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
     "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
     "source": "STAT News",
@@ -32,7 +120,7 @@
     "summary": "A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers."
   },
   {
-    "title": "STAT+: Dems probe conflicts of interest on influential preventive services panel",
+    "title": "STAT+: Democrats probe conflicts of interest on influential preventive services panel",
     "link": "https://www.statnews.com/2026/12/22/democrats-press-rfk-jr-uspstf-conflict-waivers/?utm_campaign=rss",
     "source": "STAT News",
     "category": "industry",
@@ -136,76 +224,12 @@
     "summary": "The FDA rejected Praxis Precision Medicines' epilepsy therapy, and it's now released the complete response letter to that lays out the reasons for the rejection."
   },
   {
-    "title": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-    "link": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-21T14:46:55.000Z",
-    "summary": "China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area."
-  },
-  {
-    "title": "STAT+: Pharmalittle: We’re reading about FDA plans for clinical trials, an agency hiring spree, and more",
-    "link": "https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-21T14:41:50.000Z",
-    "summary": "The FDA announced a proposed rule to speed clinical trials and named nine companies that will participate in a pilot program aimed at reducing timelines"
-  },
-  {
     "title": "Senate passes healthcare package in Congress’ final hours",
     "link": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
     "source": "BioPharma Dive",
     "category": "industry",
     "date": "2026-12-21T14:35:00.000Z",
     "summary": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk."
-  },
-  {
-    "title": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
-    "link": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-21T09:30:00.000Z",
-    "summary": "“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.”"
-  },
-  {
-    "title": "Opinion: Incarcerated people should have the right to die",
-    "link": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-21T09:30:00.000Z",
-    "summary": "“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated."
-  },
-  {
-    "title": "STAT+: 3 psychedelics issues to watch in 2027",
-    "link": "https://www.statnews.com/2026/12/21/psychedelics-fda-approval-3-key-issues-2027/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-21T09:30:00.000Z",
-    "summary": "Next year is expected to be a major turning point for psychedelics. Here are the issues we'll be watching."
-  },
-  {
-    "title": "STAT+: The keys to staving off Alzheimer’s? You can pay to find out",
-    "link": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-21T09:30:00.000Z",
-    "summary": "Brain health has become a business, catering to people eager to avoid developing Alzheimer’s, but some experts worry that companies are taking advantage of people with inflated claims."
-  },
-  {
-    "title": "STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail",
-    "link": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-21T09:30:00.000Z",
-    "summary": "Hannah Neprash, a health economist, on why the challenge facing health insurers: deciding how much to pay for clinical AI."
-  },
-  {
-    "title": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
-    "link": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-21T09:30:00.000Z",
-    "summary": "Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA"
   },
   {
     "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
@@ -232,22 +256,6 @@
     "summary": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help…"
   },
   {
-    "title": "This week in charts: Which biotech VCs team up the most?",
-    "link": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
-    "source": "BioPharma Dive",
-    "category": "industry",
-    "date": "2026-12-18T15:48:00.000Z",
-    "summary": "BioPharma Dive has been tracking investment activity involving 26 prolific firms over the past six years. New visualizations show which investors have most frequently joined forces during that time."
-  },
-  {
-    "title": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
-    "link": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
-    "source": "BioPharma Dive",
-    "category": "industry",
-    "date": "2026-12-18T15:13:00.000Z",
-    "summary": "Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. Elsewhere, Merck boosted the case for its cholesterol pill and Pfizer again tapped a vaccine technology from Novavax."
-  },
-  {
     "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
     "link": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
     "source": "FDA Press Releases",
@@ -256,35 +264,11 @@
     "summary": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious…"
   },
   {
-    "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
-    "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
-    "source": "BioPharma Dive",
-    "category": "industry",
-    "date": "2026-12-18T11:00:00.000Z",
-    "summary": "Genmab’s revenue is mostly based on royalties. Now, three “landmark” studies have triggered a potential blockbuster turnaround."
-  },
-  {
     "title": "AI platform designs dual-target peptides",
     "link": "https://www.nature.com/articles/d41573-026-00202-6",
     "source": "Nature Reviews Drug Discovery",
     "category": "research",
     "date": "2026-12-16T00:00:00.000Z",
     "summary": ""
-  },
-  {
-    "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-    "link": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-    "source": "FDA Press Releases",
-    "category": "regulatory",
-    "date": "2026-12-15T16:37:40.000Z",
-    "summary": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for…"
-  },
-  {
-    "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
-    "link": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
-    "source": "FDA Press Releases",
-    "category": "regulatory",
-    "date": "2026-12-15T14:52:27.000Z",
-    "summary": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
   }
 ]
