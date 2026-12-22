@@ -1,5 +1,85 @@
 [
   {
+    "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+    "link": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
+    "source": "BioPharma Dive",
+    "category": "industry",
+    "date": "2026-12-21T18:05:00.000Z",
+    "summary": "Through a broad deal with Soufflé Therapeutics possibly worth more than $6 billion, Amgen aims to develop RNA interference medicines that can reach targets outside the liver — a longstanding…"
+  },
+  {
+    "title": "NIH launches first long Covid drug trial for young people",
+    "link": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-21T17:53:08.000Z",
+    "summary": "Long Covid patients have been calling for more clinical trials for years. The hope for this one is that an addiction treatment will decrease inflammation and thus fatigue."
+  },
+  {
+    "title": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+    "link": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+    "source": "BioPharma Dive",
+    "category": "industry",
+    "date": "2026-12-21T17:15:00.000Z",
+    "summary": "Though the therapy, ianalumab, recently got to market for Sjögren’s disease, analysts believe Monday’s setback in immune thrombocytopenia could lower its upside."
+  },
+  {
+    "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+    "link": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+    "source": "BioPharma Dive",
+    "category": "industry",
+    "date": "2026-12-21T16:39:00.000Z",
+    "summary": "A deal with Raynovent Biotech gives AbbVie rights to a medicine that works similarly to Lilly’s popular drug, but could be dosed every other week."
+  },
+  {
+    "title": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+    "link": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
+    "source": "BioPharma Dive",
+    "category": "industry",
+    "date": "2026-12-21T15:41:00.000Z",
+    "summary": "A proposed rule could eliminate some of the administrative work involved in starting clinical studies. Elsewhere, Praxis tumbled as a drug rejection letter read more harshly than investors had…"
+  },
+  {
+    "title": "STAT+: Employers make a ‘deal with the devil,’ and Humana cuts ties with NaviHealth",
+    "link": "https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-21T15:37:49.000Z",
+    "summary": "We examine the shortcoming of workplace health insurance, and Humana breaks up with NaviHealth."
+  },
+  {
+    "title": "STAT+: FDA raises concerns about bias with Praxis trial",
+    "link": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-21T14:51:02.000Z",
+    "summary": "The FDA rejected Praxis Precision Medicines' epilepsy therapy, and it's now released the complete response letter to that lays out the reasons for the rejection."
+  },
+  {
+    "title": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
+    "link": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-21T14:46:55.000Z",
+    "summary": "China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area."
+  },
+  {
+    "title": "STAT+: Pharmalittle: We’re reading about FDA plans for clinical trials, an agency hiring spree, and more",
+    "link": "https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/?utm_campaign=rss",
+    "source": "STAT News",
+    "category": "industry",
+    "date": "2026-12-21T14:41:50.000Z",
+    "summary": "The FDA announced a proposed rule to speed clinical trials and named nine companies that will participate in a pilot program aimed at reducing timelines"
+  },
+  {
+    "title": "Senate passes healthcare package in Congress’ final hours",
+    "link": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
+    "source": "BioPharma Dive",
+    "category": "industry",
+    "date": "2026-12-21T14:35:00.000Z",
+    "summary": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk."
+  },
+  {
     "title": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
     "link": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
     "source": "STAT News",
@@ -168,14 +248,6 @@
     "summary": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious…"
   },
   {
-    "title": "JAMA expresses concern over ‘Havana syndrome’ investigations",
-    "link": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-18T13:00:55.000Z",
-    "summary": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern."
-  },
-  {
     "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
     "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
     "source": "BioPharma Dive",
@@ -184,92 +256,12 @@
     "summary": "Genmab’s revenue is mostly based on royalties. Now, three “landmark” studies have triggered a potential blockbuster turnaround."
   },
   {
-    "title": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
-    "link": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-18T09:30:00.000Z",
-    "summary": "“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy."
-  },
-  {
-    "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
-    "link": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-18T09:30:00.000Z",
-    "summary": "Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes."
-  },
-  {
-    "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
-    "link": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-18T09:30:00.000Z",
-    "summary": "At an international machine learning conference, researchers underscore that AI agents struggle at understanding science."
-  },
-  {
-    "title": "‘We have to fly off island for radiation and chemotherapy’",
-    "link": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
-    "source": "STAT News",
-    "category": "industry",
-    "date": "2026-12-18T09:30:00.000Z",
-    "summary": "Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories."
-  },
-  {
     "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
     "link": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
     "source": "BioPharma Dive",
     "category": "industry",
     "date": "2026-12-17T17:13:00.000Z",
     "summary": "News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices."
-  },
-  {
-    "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
-    "link": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
-    "source": "BioPharma Dive",
-    "category": "industry",
-    "date": "2026-12-17T16:04:00.000Z",
-    "summary": "Armed with one of the year’s larger venture funding rounds, the company joins a slew of biotechs in a race to find a better treatment for COPD."
-  },
-  {
-    "title": "GSK gains COPD drug in buyout of stealthy startup",
-    "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-    "source": "BioPharma Dive",
-    "category": "industry",
-    "date": "2026-12-16T21:00:00.000Z",
-    "summary": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets."
-  },
-  {
-    "title": "Alkermes pops on new data for sleep drug",
-    "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-    "source": "BioPharma Dive",
-    "category": "industry",
-    "date": "2026-12-16T17:14:00.000Z",
-    "summary": "Results from a study focused on “idiopathic hypersomnia” reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity."
-  },
-  {
-    "title": "Xenon bounces back with surprise win in depression study",
-    "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
-    "source": "BioPharma Dive",
-    "category": "industry",
-    "date": "2026-12-16T16:50:00.000Z",
-    "summary": "A drug program recently slowed by safety concerns produced benefits in a late-stage trial that surpassed investor expectations and calmed some fears about its future."
-  },
-  {
-    "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
-    "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
-    "source": "BioPharma Dive",
-    "category": "industry",
-    "date": "2026-12-16T16:27:35.000Z",
-    "summary": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic."
-  },
-  {
-    "title": "AI platform designs dual-target peptides",
-    "link": "https://www.nature.com/articles/d41573-026-00202-6",
-    "source": "Nature Reviews Drug Discovery",
-    "category": "research",
-    "date": "2026-12-16T00:00:00.000Z",
-    "summary": ""
   },
   {
     "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
@@ -286,21 +278,5 @@
     "category": "regulatory",
     "date": "2026-12-15T14:52:27.000Z",
     "summary": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
-  },
-  {
-    "title": "Author Correction: In vivo chimeric antigen receptor (CAR)-T cell therapy",
-    "link": "https://www.nature.com/articles/s41573-026-01610-4",
-    "source": "Nature Reviews Drug Discovery",
-    "category": "research",
-    "date": "2026-12-15T00:00:00.000Z",
-    "summary": ""
-  },
-  {
-    "title": "Author Correction: Approvals by the China NMPA in 2025",
-    "link": "https://www.nature.com/articles/s41573-026-01611-3",
-    "source": "Nature Reviews Drug Discovery",
-    "category": "research",
-    "date": "2026-12-15T00:00:00.000Z",
-    "summary": ""
   }
 ]
